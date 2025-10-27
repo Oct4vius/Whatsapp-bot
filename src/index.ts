@@ -28,11 +28,9 @@ client.on("ready", () => {
 client.on("message_create", async (msg: Message) => {
   const chat = await msg.getChat() as GroupChat;
   console.log({ id :chat.id, name: chat.name, participants: chat.participants });
-  // if (!chat.isGroup) return;
 
-  // 18298796451-1521205334@g.us
-  // 120363369151746369@g.us
-  // 18492561529-1596500981@g.us
+
+  console.log(msg.body)
 
   if (chat.id._serialized !== "18492561529-1596500981@g.us") return;
 
